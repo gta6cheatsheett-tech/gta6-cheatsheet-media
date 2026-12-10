@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-10-1647-vice-city-spots",
+ "formats": [
+  "carousel"
+ ],
+ "slides": [
+  {
+   "art": "Vice_City_14",
+   "kicker": "SPOTLIGHT",
+   "headline": "4 Vice City spots to see",
+   "lines": [
+    "All named by Rockstar"
+   ]
+  },
+  {
+   "art": "Vice_City_01",
+   "kicker": "OCEAN BEACH",
+   "headline": "Pastel + white sand",
+   "lines": [
+    "Art deco hotels on the beach",
+    "The classic Vice City postcard"
+   ]
+  },
+  {
+   "art": "Vice_City_19",
+   "kicker": "LITTLE CUBA",
+   "headline": "Bakery central",
+   "lines": [
+    "Known for busy Cuban bakeries",
+    "(panaderías)"
+   ]
+  },
+  {
+   "art": "Vice_City_22",
+   "kicker": "TISHA-WOCKA",
+   "headline": "Flea market chaos",
+   "lines": [
+    "A market full of bootleg brands"
+   ]
+  },
+  {
+   "art": "Vice_City_17",
+   "kicker": "VC PORT",
+   "headline": "Cruise ship capital",
+   "lines": [
+    "Rockstar bills it as the cruise",
+    "ship capital of the world"
+   ]
+  },
+  {
+   "art": "Vice_City_25",
+   "kicker": "DAILY GTA 6 TIPS",
+   "headline": "Save + follow",
+   "lines": [
+    "Spotlights, tips & news every day",
+    "@gta6.cheatsheet"
+   ]
+  }
+ ]
+}
