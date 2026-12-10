@@ -182,6 +182,93 @@
     "youtube": "sent"
    },
    "note": "IG reel caption has an unverified line (first dual-protagonist GTA; GTA V had 3). Delete blocked; correction comment added; flagged to Phillip to edit caption. Run fired ~2h late; renders waited ~18 min behind Index official videos step."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "7:47 AM (catch-up)",
+   "time": "2026-12-10T14:24-06:00",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "formats": [
+    "carousel",
+    "clip"
+   ],
+   "pillar": "news",
+   "hook": "GTA 6 just got another update",
+   "art": [
+    "Vice_City_05",
+    "Jason_and_Lucia_03",
+    "Leonida_Keys_02",
+    "Vice_City_12",
+    "Grassrivers_02"
+   ],
+   "source": "Launch_Trailer",
+   "scenes": [
+    2,
+    18,
+    25
+   ],
+   "ids": {
+    "carousel_job": "2026-12-10-0747-dec8-update",
+    "clip_job": "2026-12-10-0747-dec8-update-v2-clip",
+    "instagram_carousel": "18006925826797658",
+    "tiktok_buffer": "6b1b0a73299f10b829ec58c3",
+    "youtube_buffer": "6b1b0a7e699ba6992479bbf5"
+   },
+   "status": {
+    "instagram": "published",
+    "tiktok": "sending",
+    "youtube": "sent"
+   },
+   "sources": [
+    "Rockstar Support TU 930.087.001 notes via Game Informer, TweakTown, Beebom (sizes)"
+   ],
+   "note": "v1 clip job (dec8-update-clip) superseded; v2 uses start 5.0-9.0 to skip title card."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "11:47 AM",
+   "time": "2026-12-10T14:24-06:00",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "formats": [
+    "clip reel",
+    "story"
+   ],
+   "pillar": "how-to/money",
+   "hook": "Stop being broke in GTA 6",
+   "art": [],
+   "source": "Launch_Trailer",
+   "scenes": [
+    6,
+    11,
+    17,
+    23
+   ],
+   "ids": {
+    "clip_job": "2026-12-10-1147-stop-being-broke-v2-clip",
+    "instagram_reel": "17893514886619568",
+    "instagram_story": "18139626607655941",
+    "tiktok_buffer": "6b1b0a56ca5a90a286c813d4",
+    "youtube_buffer": "6b1b0a71699ba6992479bb7a"
+   },
+   "status": {
+    "instagram": "published",
+    "tiktok": "sending",
+    "youtube": "sent"
+   },
+   "sources": [
+    "PC Gamer GTA 6 money guide",
+    "Dot Esports early money",
+    "EGW (back-door shops $6-15K)"
+   ],
+   "note": "Run fired ~2h late. v1 clip opened on the ROCKSTAR GAMES PRESENTS title card (scene 6 start); re-rendered with start 19.5-23.5. Renders waited ~18 min behind Index official videos step. Buffer upload_asset needs reconnect permissions; posting with assets [{video:{url}}] works."
   }
  ],
  "misses": [
@@ -239,6 +326,16 @@
    "date": "2026-11-20",
    "slot": "7:47 AM catch-up",
    "reason": "day-2-leonida carousel rendered but never posted; now >24h old, dropped"
+  },
+  {
+   "date": "2026-11-23..2026-12-10",
+   "slot": "all slots 2026-11-23 through 2026-12-09, plus 2026-12-10 7:47 AM",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "No runs recorded (no log entries, no repo jobs, no Buffer posts since 2026-11-23 04:06 UTC); scheduled task did not fire or failed before logging. Only 2026-12-10 7:47 AM caught up (this run); rest older than 24h or superseded."
   }
  ],
  "metrics": {
@@ -397,6 +494,41 @@
   {
    "date": "2026-11-22",
    "scene": 26,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 2,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 18,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 25,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 6,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 11,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 17,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 23,
    "source": "Launch_Trailer"
   }
  ]
