@@ -269,6 +269,56 @@
     "EGW (back-door shops $6-15K)"
    ],
    "note": "Run fired ~2h late. v1 clip opened on the ROCKSTAR GAMES PRESENTS title card (scene 6 start); re-rendered with start 19.5-23.5. Renders waited ~18 min behind Index official videos step. Buffer upload_asset needs reconnect permissions; posting with assets [{video:{url}}] works."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "4:47 PM",
+   "time": "2026-12-10T17:18-06:00",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "formats": [
+    "carousel",
+    "clip",
+    "story"
+   ],
+   "pillar": "spotlight",
+   "hook": "Vice City looks unreal / 4 Vice City spots Rockstar wants you to see",
+   "art": [
+    "Vice_City_14",
+    "Vice_City_01",
+    "Vice_City_19",
+    "Vice_City_22",
+    "Vice_City_17",
+    "Vice_City_25"
+   ],
+   "source": "Extended_Look",
+   "scenes": [
+    "EL 539.0-543.2",
+    "EL 365.0-369.1",
+    "EL 380.0-382.5"
+   ],
+   "ids": {
+    "carousel_job": "2026-12-10-1647-vice-city-spots",
+    "clip_job": "2026-12-10-1647-vice-city-spots-v2-clip",
+    "instagram_carousel": "18477417994138229",
+    "instagram_story": "18123291119107817",
+    "tiktok_buffer": "6b1b3332ffb008d72588b736",
+    "youtube_buffer": "6b1b333dffb008d72588b743"
+   },
+   "status": {
+    "instagram": "published",
+    "tiktok": "sending",
+    "youtube": "sent"
+   },
+   "sources": [
+    "Game Informer 2025-05-06 six major areas (quoting Rockstar site)",
+    "PC Gamer GTA 6 map",
+    "GosuGamers (Rockstar quote: VC Port cruise ship capital)"
+   ],
+   "note": "First Extended_Look clip (start/end segments). v1 Launch_Trailer clip (scenes 7,16,24) rendered only 4.2s because those scenes are short; superseded, not posted. Pushing v2 cancelled the pending carousel run but the v2 run built both. Renders wait ~15 min behind the Index step of the previous run. No new IG comments."
   }
  ],
  "misses": [
@@ -530,6 +580,21 @@
    "date": "2026-12-10",
    "scene": 23,
    "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "source": "Extended_Look",
+   "scene": "EL@539"
+  },
+  {
+   "date": "2026-12-10",
+   "source": "Extended_Look",
+   "scene": "EL@365"
+  },
+  {
+   "date": "2026-12-10",
+   "source": "Extended_Look",
+   "scene": "EL@380"
   }
  ]
 }
