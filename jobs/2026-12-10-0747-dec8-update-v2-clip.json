@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-10-0747-dec8-update-v2-clip",
+ "type": "clip",
+ "source": "Launch_Trailer",
+ "segments": [
+  {
+   "start": 5,
+   "end": 9
+  },
+  {
+   "scene": 18,
+   "max": 2
+  },
+  {
+   "scene": 25,
+   "max": 4
+  }
+ ],
+ "hook": "GTA 6 JUST GOT ANOTHER UPDATE",
+ "captions": [
+  "Title Update 930.087.001 dropped Dec 8",
+  "3 stuck story missions fixed",
+  "Autosave + wanted level fixes too"
+ ]
+}
