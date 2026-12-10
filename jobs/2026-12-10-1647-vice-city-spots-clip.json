@@ -1,0 +1,25 @@
+{
+ "id": "2026-12-10-1647-vice-city-spots-clip",
+ "type": "clip",
+ "source": "Launch_Trailer",
+ "segments": [
+  {
+   "scene": 7,
+   "max": 4
+  },
+  {
+   "scene": 16,
+   "max": 4
+  },
+  {
+   "scene": 24,
+   "max": 4
+  }
+ ],
+ "hook": "VICE CITY LOOKS UNREAL",
+ "captions": [
+  "Cruising Vice City with the top down",
+  "The nightlife glows neon",
+  "Sunsets over the water hit different"
+ ]
+}
