@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-10-1147-stop-being-broke-clip",
+ "type": "clip",
+ "source": "Launch_Trailer",
+ "segments": [
+  {
+   "scene": 6,
+   "max": 4
+  },
+  {
+   "scene": 11,
+   "max": 3
+  },
+  {
+   "scene": 17,
+   "max": 4
+  },
+  {
+   "scene": 23,
+   "max": 3
+  }
+ ],
+ "hook": "STOP BEING BROKE IN GTA 6",
+ "captions": [
+  "Sell older, low-key cars to Moses (Chapter 2)",
+  "Rob criminals mid-job and take their loot",
+  "Snap gun = back-door store jobs ($6K-$15K)",
+  "Bank your cash, keep a few hundred on you"
+ ]
+}
