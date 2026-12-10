@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-10-0747-dec8-update",
+ "formats": [
+  "carousel"
+ ],
+ "slides": [
+  {
+   "art": "Vice_City_05",
+   "kicker": "GTA 6 NEWS",
+   "headline": "New GTA 6 update is live",
+   "lines": [
+    "Title Update 930.087.001 - Dec 8",
+    "PS5 + Xbox Series X|S"
+   ]
+  },
+  {
+   "art": "Jason_and_Lucia_03",
+   "kicker": "HEADLINE FIX",
+   "headline": "Stuck missions fixed",
+   "lines": [
+    "3 story missions that could stop progressing now work"
+   ]
+  },
+  {
+   "art": "Leonida_Keys_02",
+   "kicker": "ALSO FIXED",
+   "headline": "Autosave + more",
+   "rows": [
+    [
+     "Autosave",
+     "Improved"
+    ],
+    [
+     "Wanted levels",
+     "Apply correctly"
+    ],
+    [
+     "Visuals",
+     "Heat haze, LOD pop-in"
+    ],
+    [
+     "Phone",
+     "No more map clipping"
+    ]
+   ]
+  },
+  {
+   "art": "Vice_City_12",
+   "kicker": "PRO TIP",
+   "headline": "Update before you play",
+   "lines": [
+    "About 643 MB on PS5, 1.77 GB on Xbox",
+    "PS5 rollout is staged"
+   ]
+  },
+  {
+   "art": "Grassrivers_02",
+   "kicker": "GTA 6 CHEAT SHEET",
+   "headline": "Save + follow",
+   "lines": [
+    "Daily GTA 6 tips and news",
+    "@gta6.cheatsheet"
+   ]
+  }
+ ]
+}
