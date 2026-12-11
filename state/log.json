@@ -448,6 +448,58 @@
     "tiktok": "sending",
     "youtube": "daily-limit error on shareNow; rescheduled to 2026-12-11T20:40Z (Buffer cap looks like rolling 24h; unconfirmed)"
    }
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "4:47 PM",
+   "time": "2026-12-11T17:40-06:00",
+   "platforms": [
+    "instagram",
+    "tiktok"
+   ],
+   "formats": [
+    "carousel",
+    "clip",
+    "story"
+   ],
+   "pillar": "spotlight (side activities)",
+   "hook": "Rockstar really added THIS / Not everything in GTA 6 is crime",
+   "art": [
+    "Vice_City_10",
+    "Grassrivers_04",
+    "Leonida_Keys_05",
+    "Mount_Kalaga_National_Park_03",
+    "Ambrosia_03",
+    "Leonida_Keys_07"
+   ],
+   "source": "Extended_Look",
+   "scenes": [
+    "EL 1030.0-1032.9",
+    "EL 1036.1-1038.6",
+    "EL 1045.05-1046.85",
+    "EL 1038.8-1042.1"
+   ],
+   "ids": {
+    "carousel_job": "2026-12-11-1647-side-activities-v3",
+    "clip_job": "2026-12-11-1647-side-activities-clip",
+    "instagram_carousel": "18184442986446855",
+    "instagram_story": "18256075648310985",
+    "tiktok_buffer": "6b1c83a36424bceeb2e631a4",
+    "tiktok_url": "https://tiktok.com/@gta6.cheatsheet/video/7718188585639251214",
+    "youtube_buffer_error": "6b1c83ad7581d792d3c8d735"
+   },
+   "sources": [
+    "Altchar side activities guide",
+    "Tech4Gamers (Game Informer preview: scuba, airboats)",
+    "esports.gg activities",
+    "Rockstar Mount Kalaga description (hunting, fishing, off-road)"
+   ],
+   "status": {
+    "instagram": "published",
+    "tiktok": "sent",
+    "youtube": "error: Buffer daily posting limit reached; left errored"
+   },
+   "note": "Clip 10.4s (airboat, scuba, jet ski, gym). Carousel v1+v2 renders failed (v1 commit race / setup-ffmpeg Failed to read version from readme); v3 succeeded. No IG comments."
   }
  ],
  "misses": [
@@ -533,6 +585,14 @@
     "youtube"
    ],
    "reason": "No run recorded for the 7:47 AM slot; caught up in the 11:47 AM run (IG carousel + story, TikTok clip). YouTube skipped: Buffer daily limit."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "4:47 PM",
+   "platforms": [
+    "youtube"
+   ],
+   "reason": "Buffer YouTube daily posting limit reached (3/day cap)"
   }
  ],
  "metrics": {
@@ -863,6 +923,26 @@
    "date": "2026-12-11",
    "scene": "EL@483.7",
    "source": "Extended_Look"
+  },
+  {
+   "date": "2026-12-11",
+   "source": "Extended_Look",
+   "scene": "EL@1030"
+  },
+  {
+   "date": "2026-12-11",
+   "source": "Extended_Look",
+   "scene": "EL@1036.1"
+  },
+  {
+   "date": "2026-12-11",
+   "source": "Extended_Look",
+   "scene": "EL@1045.05"
+  },
+  {
+   "date": "2026-12-11",
+   "source": "Extended_Look",
+   "scene": "EL@1038.8"
   }
  ]
 }
