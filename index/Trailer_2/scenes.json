@@ -1,0 +1,181 @@
+{
+ "source": "Trailer_2",
+ "duration": 166.733333,
+ "scenes": [
+  {
+   "scene": 1,
+   "start": 0.0,
+   "end": 8.13
+  },
+  {
+   "scene": 2,
+   "start": 8.13,
+   "end": 9.8
+  },
+  {
+   "scene": 3,
+   "start": 9.8,
+   "end": 11.47
+  },
+  {
+   "scene": 4,
+   "start": 11.47,
+   "end": 13.67
+  },
+  {
+   "scene": 5,
+   "start": 13.67,
+   "end": 18.83
+  },
+  {
+   "scene": 6,
+   "start": 18.83,
+   "end": 23.27
+  },
+  {
+   "scene": 7,
+   "start": 23.27,
+   "end": 34.6
+  },
+  {
+   "scene": 8,
+   "start": 34.6,
+   "end": 38.37
+  },
+  {
+   "scene": 9,
+   "start": 38.37,
+   "end": 41.6
+  },
+  {
+   "scene": 10,
+   "start": 41.6,
+   "end": 45.27
+  },
+  {
+   "scene": 11,
+   "start": 45.27,
+   "end": 49.83
+  },
+  {
+   "scene": 12,
+   "start": 49.83,
+   "end": 51.87
+  },
+  {
+   "scene": 13,
+   "start": 51.87,
+   "end": 60.57
+  },
+  {
+   "scene": 14,
+   "start": 60.57,
+   "end": 63.1
+  },
+  {
+   "scene": 15,
+   "start": 63.1,
+   "end": 66.2
+  },
+  {
+   "scene": 16,
+   "start": 66.2,
+   "end": 79.5
+  },
+  {
+   "scene": 17,
+   "start": 79.5,
+   "end": 81.4
+  },
+  {
+   "scene": 18,
+   "start": 81.4,
+   "end": 83.1
+  },
+  {
+   "scene": 19,
+   "start": 83.1,
+   "end": 85.1
+  },
+  {
+   "scene": 21,
+   "start": 86.0,
+   "end": 88.23
+  },
+  {
+   "scene": 22,
+   "start": 88.23,
+   "end": 89.5
+  },
+  {
+   "scene": 23,
+   "start": 89.5,
+   "end": 92.0
+  },
+  {
+   "scene": 24,
+   "start": 92.0,
+   "end": 96.13
+  },
+  {
+   "scene": 25,
+   "start": 96.13,
+   "end": 97.67
+  },
+  {
+   "scene": 26,
+   "start": 97.67,
+   "end": 99.67
+  },
+  {
+   "scene": 27,
+   "start": 99.67,
+   "end": 111.3
+  },
+  {
+   "scene": 28,
+   "start": 111.3,
+   "end": 117.1
+  },
+  {
+   "scene": 31,
+   "start": 118.83,
+   "end": 125.77
+  },
+  {
+   "scene": 33,
+   "start": 126.73,
+   "end": 129.37
+  },
+  {
+   "scene": 34,
+   "start": 129.37,
+   "end": 134.4
+  },
+  {
+   "scene": 35,
+   "start": 134.4,
+   "end": 138.13
+  },
+  {
+   "scene": 36,
+   "start": 138.13,
+   "end": 140.03
+  },
+  {
+   "scene": 37,
+   "start": 140.03,
+   "end": 141.83
+  },
+  {
+   "scene": 38,
+   "start": 141.83,
+   "end": 143.73
+  },
+  {
+   "scene": 39,
+   "start": 143.73,
+   "end": 166.73
+  }
+ ]
+}
