@@ -319,6 +319,42 @@
     "GosuGamers (Rockstar quote: VC Port cruise ship capital)"
    ],
    "note": "First Extended_Look clip (start/end segments). v1 Launch_Trailer clip (scenes 7,16,24) rendered only 4.2s because those scenes are short; superseded, not posted. Pushing v2 cancelled the pending carousel run but the v2 run built both. Renders wait ~15 min behind the Index step of the previous run. No new IG comments."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "7:47 PM",
+   "time": "2026-12-10T20:16-06:00",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "formats": [
+    "clip reel",
+    "story"
+   ],
+   "pillar": "engagement (pick a number)",
+   "hook": "What are you doing first?",
+   "art": [],
+   "source": "Launch_Trailer",
+   "scenes": [
+    3,
+    7,
+    16,
+    14
+   ],
+   "ids": {
+    "clip_job": "2026-12-10-1947-what-first-v2-clip",
+    "instagram_reel": "18125160121980618",
+    "instagram_story": "18096296405199424",
+    "tiktok_buffer": "6b1b5cf99b8eb9c2dd0b7872"
+   },
+   "status": {
+    "instagram": "published",
+    "tiktok": "sending",
+    "youtube": "error: Buffer limit reached - YouTube allows max 3 scheduled posts/day via Buffer; not posted"
+   },
+   "note": "v1 (what-first-clip) caption 1 said boat day on the water but scene 3 is a boat in a workshop; re-rendered v2 with Working on a boat. Clip 6.4s. No new IG comments. YouTube 3/day cap means one of 4 daily slots cannot go to YouTube."
   }
  ],
  "misses": [
@@ -386,6 +422,14 @@
     "youtube"
    ],
    "reason": "No runs recorded (no log entries, no repo jobs, no Buffer posts since 2026-11-23 04:06 UTC); scheduled task did not fire or failed before logging. Only 2026-12-10 7:47 AM caught up (this run); rest older than 24h or superseded."
+  },
+  {
+   "date": "2026-12-10",
+   "slot": "7:47 PM",
+   "platforms": [
+    "youtube"
+   ],
+   "reason": "Buffer YouTube daily cap (3 posts/day) reached"
   }
  ],
  "metrics": {
@@ -473,6 +517,62 @@
     "note": "Buffer reports 0 views on all Shorts; 2 earlier posts errored"
    },
    "lessons": "Footage + money how-to clip wins big on every platform (~4-8x others). Art reels and carousels underperform. Test tomorrow: footage money/tips clip at both 11:47 and 7:47."
+  },
+  "2026-12-10": {
+   "instagram": {
+    "followers": 1,
+    "media_count": 10,
+    "posts": [
+     {
+      "media_id": "17893514886619568",
+      "hook": "Stop being broke",
+      "type": "clip reel",
+      "reach": 129,
+      "views": 148,
+      "likes": 1,
+      "avg_watch_ms": 5646
+     },
+     {
+      "media_id": "18006925826797658",
+      "type": "carousel (update)",
+      "reach": 0
+     },
+     {
+      "media_id": "18477417994138229",
+      "type": "carousel (vice city spots)",
+      "reach": 0
+     }
+    ]
+   },
+   "tiktok": {
+    "posts": [
+     {
+      "hook": "Stop being broke (money clip)",
+      "views": 992,
+      "likes": 44,
+      "avg_watch_s": 6.86,
+      "eng": 4.44
+     },
+     {
+      "hook": "Vice City looks unreal (EL clip)",
+      "views": 235,
+      "likes": 11,
+      "avg_watch_s": 4.85,
+      "eng": 4.68
+     },
+     {
+      "hook": "GTA 6 just got another update (news clip)",
+      "views": 215,
+      "likes": 1,
+      "avg_watch_s": 11.93,
+      "eng": 0.47
+     }
+    ]
+   },
+   "youtube": {
+    "note": "Buffer shows 0 views on all 3 Shorts today (may lag)"
+   },
+   "lessons": "Money/how-to footage clip wins again (~4x views of other clips on TikTok, best IG reach). News clip held attention (11.9s avg) but got almost no likes. Carousels show 0 reach in Windsor cache. Test tomorrow: money/tips footage clip in the 7:47 PM slot too (tips vs engagement)."
   }
  },
  "used_scenes": [
@@ -595,6 +695,26 @@
    "date": "2026-12-10",
    "source": "Extended_Look",
    "scene": "EL@380"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 3,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 7,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 16,
+   "source": "Launch_Trailer"
+  },
+  {
+   "date": "2026-12-10",
+   "scene": 14,
+   "source": "Launch_Trailer"
   }
  ]
 }
