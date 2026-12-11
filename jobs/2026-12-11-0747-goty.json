@@ -1,0 +1,88 @@
+{
+ "id": "2026-12-11-0747-goty",
+ "formats": [
+  "carousel"
+ ],
+ "slides": [
+  {
+   "art": "Jason_and_Lucia_05",
+   "kicker": "THE GAME AWARDS 2026",
+   "headline": "GTA 6 is Game of the Year",
+   "lines": [
+    "8 wins on Dec 10 in Los Angeles",
+    "Most of any game on the night"
+   ]
+  },
+  {
+   "art": "Vice_City_03",
+   "kicker": "ALL 8 WINS (1/2)",
+   "headline": "The big ones",
+   "rows": [
+    [
+     "Game of the Year",
+     "GTA 6"
+    ],
+    [
+     "Game Direction",
+     "GTA 6"
+    ],
+    [
+     "Narrative",
+     "GTA 6"
+    ],
+    [
+     "Performance",
+     "Manni L. Perez"
+    ]
+   ]
+  },
+  {
+   "art": "Vice_City_20",
+   "kicker": "ALL 8 WINS (2/2)",
+   "headline": "And the rest",
+   "rows": [
+    [
+     "Score + Music",
+     "GTA 6"
+    ],
+    [
+     "Audio Design",
+     "GTA 6"
+    ],
+    [
+     "Action/Adventure",
+     "GTA 6"
+    ],
+    [
+     "Players' Voice",
+     "GTA 6 (fan vote)"
+    ]
+   ]
+  },
+  {
+   "art": "Lucia_Caminos_04",
+   "kicker": "BEST PERFORMANCE",
+   "headline": "Lucia takes the stage",
+   "lines": [
+    "Manni L. Perez won for playing Lucia Caminos"
+   ]
+  },
+  {
+   "art": "Leonida_Keys_04",
+   "kicker": "THE ONE IT MISSED",
+   "headline": "Art Direction went to Zelda",
+   "lines": [
+    "Ocarina of Time took that one"
+   ]
+  },
+  {
+   "art": "Grassrivers_05",
+   "kicker": "GTA 6 CHEAT SHEET",
+   "headline": "Save + follow",
+   "lines": [
+    "Daily GTA 6 tips and news",
+    "@gta6.cheatsheet"
+   ]
+  }
+ ]
+}
