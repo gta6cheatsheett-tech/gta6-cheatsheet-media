@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-11-1647-side-activities",
+ "formats": [
+  "carousel"
+ ],
+ "slides": [
+  {
+   "art": "Vice_City_10",
+   "kicker": "SPOTLIGHT",
+   "headline": "Not everything is crime",
+   "lines": [
+    "Side activities Rockstar showed off",
+    "Swipe for 5 to try tonight"
+   ]
+  },
+  {
+   "art": "Grassrivers_04",
+   "kicker": "AIRBOATS",
+   "headline": "Rip through the swamps",
+   "lines": [
+    "Airboats run the Grassrivers wetlands"
+   ]
+  },
+  {
+   "art": "Leonida_Keys_05",
+   "kicker": "SCUBA DIVING",
+   "headline": "Go under the waves",
+   "lines": [
+    "Dive the reefs off the Leonida Keys"
+   ]
+  },
+  {
+   "art": "Mount_Kalaga_National_Park_03",
+   "kicker": "THE OUTDOORS",
+   "headline": "Hunt + fish in Kalaga",
+   "lines": [
+    "Rockstar pitches it for hunting, fishing and off-road trails"
+   ]
+  },
+  {
+   "art": "Ambrosia_03",
+   "kicker": "MORE TO DO",
+   "headline": "And there is more",
+   "rows": [
+    [
+     "Jet skis",
+     "Coast + rivers"
+    ],
+    [
+     "Kayaks",
+     "Swamps + canals"
+    ],
+    [
+     "Gyms",
+     "Pump iron"
+    ],
+    [
+     "Pool + mini-golf",
+     "Chill nights"
+    ]
+   ]
+  },
+  {
+   "art": "Leonida_Keys_07",
+   "kicker": "GTA 6 CHEAT SHEET",
+   "headline": "Save + follow",
+   "lines": [
+    "Daily GTA 6 tips and news",
+    "@gta6.cheatsheet"
+   ]
+  }
+ ]
+}
