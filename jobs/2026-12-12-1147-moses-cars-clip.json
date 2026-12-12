@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-12-1147-moses-cars-clip",
+ "type": "clip",
+ "source": "Trailer_2",
+ "segments": [
+  {
+   "scene": 7,
+   "max": 4
+  },
+  {
+   "scene": 8,
+   "max": 3.5
+  },
+  {
+   "scene": 6,
+   "max": 3.5
+  },
+  {
+   "scene": 31,
+   "max": 3.5
+  }
+ ],
+ "hook": "HOW TO FLIP STOLEN CARS IN GTA 6",
+ "captions": [
+  "Moses buys stolen cars in Port Gellhorn (Chapter 2)",
+  "Most cars pay around $1,000 or more",
+  "No trackers: check the WAiNK app first",
+  "Steal a few streets away & avoid damage"
+ ]
+}
