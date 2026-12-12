@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-12-1647-leonida-keys-clip",
+ "type": "clip",
+ "source": "Trailer_2",
+ "segments": [
+  {
+   "scene": 2,
+   "max": 1.7
+  },
+  {
+   "scene": 4,
+   "max": 2.2
+  },
+  {
+   "scene": 3,
+   "max": 1.7
+  },
+  {
+   "scene": 19,
+   "max": 2
+  }
+ ],
+ "hook": "THE LEONIDA KEYS LOOK UNREAL",
+ "captions": [
+  "Welcome to the Leonida Keys",
+  "Jason works for local drug runners here",
+  "Brian Heder: old-school Keys smuggler",
+  "Sunsets on the water hit different"
+ ]
+}
