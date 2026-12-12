@@ -626,6 +626,53 @@
     "youtube": "not posted (same block)"
    },
    "note": "Run fired 1h07m late. Clip 14.4s, frames checked. No IG comments in last 3d."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "4:47 PM",
+   "time": "2026-12-12T17:12-06:00",
+   "platforms": [
+    "instagram"
+   ],
+   "formats": [
+    "carousel",
+    "story",
+    "clip (rendered, not posted)"
+   ],
+   "pillar": "spotlight (Leonida Keys)",
+   "hook": "Inside the Leonida Keys / THE LEONIDA KEYS LOOK UNREAL",
+   "art": [
+    "Leonida_Keys_01",
+    "Leonida_Keys_03",
+    "Brian_Heder_01",
+    "Jason_Duval_03",
+    "Cal_Hampton_01",
+    "Leonida_Keys_06"
+   ],
+   "source": "Trailer_2",
+   "scenes": [
+    2,
+    4,
+    3,
+    19
+   ],
+   "ids": {
+    "carousel_job": "2026-12-12-1647-leonida-keys-v2",
+    "clip_job": "2026-12-12-1647-leonida-keys-clip",
+    "instagram_carousel": "18121818724798057",
+    "instagram_story": "18027671306716379"
+   },
+   "note": "Run on time. Carousel v1 failed at Commit posts (race with clip run again); v2 succeeded. Clip 6.7s, frames checked. No IG comments in last 3d. Tip: stagger carousel PUT until clip run finishes to avoid the race.",
+   "sources": [
+    "Rockstar VI site: Jason (Keys, local drug runners), Brian (rent-free for shakedowns), Cal (Coast Guard comms)",
+    "Game Informer six areas (Keys dangerous waters)",
+    "GosuGamers locations (gateway to paradise, casual dress code, bars)"
+   ],
+   "status": {
+    "instagram": "published",
+    "tiktok": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 16:53); Windsor TikTok/YouTube publishing scopes still missing",
+    "youtube": "not posted (same block)"
+   }
   }
  ],
  "misses": [
@@ -738,6 +785,15 @@
     "youtube"
    ],
    "reason": "Buffer upload_asset now required for video and fails: 'connector requires additional permissions' (reconnect Buffer). Windsor fallback also blocked: TikTok needs publishing scope (reconnect at onboard.windsor.ai/app/tiktok_organic_v2), YouTube connection is read-only (reconnect at onboard.windsor.ai/app/youtube with all permissions)."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "4:47 PM",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 16:53); Windsor TikTok/YouTube publishing scopes still missing"
   }
  ],
  "metrics": {
@@ -1235,9 +1291,37 @@
    "date": "2026-12-12",
    "scene": 31,
    "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 2,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 4,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 3,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 19,
+   "source": "Trailer_2"
   }
  ],
  "pending_reposts": [
+  {
+   "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-12-1647-leonida-keys-clip/reel.mp4",
+   "hook": "The Leonida Keys look unreal",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ]
+  },
   {
    "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-12-1147-moses-cars-clip/reel.mp4",
    "hook": "How to flip stolen cars in GTA 6",
