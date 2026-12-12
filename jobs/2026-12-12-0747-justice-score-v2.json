@@ -1,0 +1,78 @@
+{
+ "id": "2026-12-12-0747-justice-score-v2",
+ "formats": [
+  "carousel"
+ ],
+ "slides": [
+  {
+   "art": "Vice_City_08",
+   "kicker": "NEWS",
+   "headline": "GTA 6's score is out",
+   "lines": [
+    "Justice's Original Score dropped Dec 11"
+   ]
+  },
+  {
+   "art": "Jason_and_Lucia_11",
+   "kicker": "THE SCORE",
+   "headline": "What's on it",
+   "rows": [
+    [
+     "Composer",
+     "Justice"
+    ],
+    [
+     "Tracks",
+     "30 + digital bonus"
+    ],
+    [
+     "Length",
+     "About 3 hours"
+    ],
+    [
+     "Formats",
+     "Streaming, 2-CD, 3-LP"
+    ]
+   ]
+  },
+  {
+   "art": "Vice_City_26",
+   "kicker": "DON'T MIX THEM UP",
+   "headline": "Score vs. The Album",
+   "rows": [
+    [
+     "Original Score",
+     "Justice, 30 tracks"
+    ],
+    [
+     "Out",
+     "Dec 11"
+    ],
+    [
+     "The Album",
+     "34 songs, many artists"
+    ],
+    [
+     "Out",
+     "Nov 20"
+    ]
+   ]
+  },
+  {
+   "art": "Leonida_Keys_02",
+   "kicker": "YOUR TURN",
+   "headline": "Radio or score?",
+   "lines": [
+    "Which GTA 6 music do you play most?"
+   ]
+  },
+  {
+   "art": "Vice_City_12",
+   "kicker": "GTA 6 CHEAT SHEET",
+   "headline": "Save + follow",
+   "lines": [
+    "Daily verified GTA 6 tips & news"
+   ]
+  }
+ ]
+}
