@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-12-0747-justice-score-v2-clip",
+ "type": "clip",
+ "source": "Trailer_1",
+ "segments": [
+  {
+   "scene": 2,
+   "max": 2.3
+  },
+  {
+   "scene": 11,
+   "max": 2.6
+  },
+  {
+   "scene": 15,
+   "max": 1.5
+  },
+  {
+   "scene": 14,
+   "max": 2.6
+  }
+ ],
+ "hook": "GTA 6'S SCORE JUST DROPPED",
+ "captions": [
+  "Justice's GTA 6 Original Score is out now",
+  "30 tracks + digital bonus tracks",
+  "About 3 hours of music from the game",
+  "Streaming now, plus CD and vinyl"
+ ]
+}
