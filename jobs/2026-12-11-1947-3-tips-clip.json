@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-11-1947-3-tips-clip",
+ "type": "clip",
+ "source": "Trailer_2",
+ "segments": [
+  {
+   "scene": 11,
+   "max": 3.6
+  },
+  {
+   "scene": 13,
+   "max": 3.6
+  },
+  {
+   "scene": 5,
+   "max": 3.6
+  },
+  {
+   "scene": 8,
+   "max": 3.6
+  }
+ ],
+ "hook": "3 GTA 6 TIPS NOBODY TELLS YOU",
+ "captions": [
+  "Wasted or Busted? Your pocket cash is gone",
+  "Bank it: BuckMe app > ATM Finder",
+  "Love a car? Register it at Pay 'n' Spray",
+  "Long drive? RydeMe + $100 skips it"
+ ]
+}
