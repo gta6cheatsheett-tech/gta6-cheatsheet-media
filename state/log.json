@@ -543,6 +543,89 @@
     "youtube": "sent"
    },
    "note": "First Trailer_2 clip (now indexed). 14.4s. Run on time. Frames checked by downloading reel to the workspace (curl to raw.githubusercontent works) and extracting stills. No IG comments in last 3d. YouTube cap looks rolling-24h: posted fine with only one YT post in prior 24h."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "7:47 AM (catch-up)",
+   "time": "2026-12-12T13:40-06:00",
+   "platforms": [
+    "instagram"
+   ],
+   "formats": [
+    "carousel",
+    "story"
+   ],
+   "pillar": "news",
+   "hook": "GTA 6's score just dropped",
+   "art": [
+    "Vice_City_08",
+    "Jason_and_Lucia_11",
+    "Vice_City_26",
+    "Leonida_Keys_02",
+    "Vice_City_12"
+   ],
+   "source": "Trailer_1",
+   "scenes": [
+    2,
+    11,
+    15,
+    14
+   ],
+   "ids": {
+    "carousel_job": "2026-12-12-0747-justice-score-v2",
+    "clip_job": "2026-12-12-0747-justice-score-v2-clip",
+    "instagram_carousel": "17978416911194724",
+    "instagram_story": "18020202227968287"
+   },
+   "sources": [
+    "Rockstar VI page: Original Score by Justice Out Now (Dec 11)",
+    "Rockstar music page: 30 tracks + digital bonus tracks",
+    "themusicuniverse/Complex: 2-CD, 3-LP, ~3 hours",
+    "DJ Mag/Complex: The Album 34 tracks Nov 20"
+   ],
+   "status": {
+    "instagram": "published",
+    "tiktok": "not posted: Buffer upload_asset now required for video and fails: 'connector requires additional permissions' (reconnect Buffer). Windsor fallback also blocked: TikTok needs publishing scope (reconnect at onboard.windsor.ai/app/tiktok_organic_v2), YouTube connection is read-only (reconnect at onboard.windsor.ai/app/youtube with all permissions).",
+    "youtube": "not posted (same block)"
+   },
+   "note": "No 7:47 AM run fired. First carousel+clip run failed at Commit posts (race with the moses clip run); re-pushed as -v2. Clip 8.2s rendered and checked, ready to post to TikTok/YT once reconnected."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "11:47 AM",
+   "time": "2026-12-12T13:05-06:00",
+   "platforms": [
+    "instagram"
+   ],
+   "formats": [
+    "clip reel",
+    "story"
+   ],
+   "pillar": "how-to/money",
+   "hook": "How to flip stolen cars in GTA 6",
+   "art": [],
+   "source": "Trailer_2",
+   "scenes": [
+    7,
+    8,
+    6,
+    31
+   ],
+   "ids": {
+    "clip_job": "2026-12-12-1147-moses-cars-clip",
+    "instagram_reel": "18001382421105720",
+    "instagram_story": "18100155320693377"
+   },
+   "sources": [
+    "GTABase fast money guide (Moses, Port Gellhorn, Ch2, ~$1,000+, no trackers/WAiNK, steal away from shop, cooldown)",
+    "NoobFeed money guide (corroborates)"
+   ],
+   "status": {
+    "instagram": "published",
+    "tiktok": "not posted: Buffer upload_asset now required for video and fails: 'connector requires additional permissions' (reconnect Buffer). Windsor fallback also blocked: TikTok needs publishing scope (reconnect at onboard.windsor.ai/app/tiktok_organic_v2), YouTube connection is read-only (reconnect at onboard.windsor.ai/app/youtube with all permissions).",
+    "youtube": "not posted (same block)"
+   },
+   "note": "Run fired 1h07m late. Clip 14.4s, frames checked. No IG comments in last 3d."
   }
  ],
  "misses": [
@@ -636,6 +719,25 @@
     "youtube"
    ],
    "reason": "Buffer YouTube daily posting limit reached (3/day cap)"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "7:47 AM",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "No run fired for the slot; caught up at 1:40 PM on Instagram (carousel + story). TikTok/YouTube not posted: Buffer and Windsor posting permissions."
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "11:47 AM",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "Buffer upload_asset now required for video and fails: 'connector requires additional permissions' (reconnect Buffer). Windsor fallback also blocked: TikTok needs publishing scope (reconnect at onboard.windsor.ai/app/tiktok_organic_v2), YouTube connection is read-only (reconnect at onboard.windsor.ai/app/youtube with all permissions)."
   }
  ],
  "metrics": {
@@ -1093,6 +1195,64 @@
    "date": "2026-12-11",
    "scene": 8,
    "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 2,
+   "source": "Trailer_1"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 11,
+   "source": "Trailer_1"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 15,
+   "source": "Trailer_1"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 14,
+   "source": "Trailer_1"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 7,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 8,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 6,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 31,
+   "source": "Trailer_2"
+  }
+ ],
+ "pending_reposts": [
+  {
+   "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-12-1147-moses-cars-clip/reel.mp4",
+   "hook": "How to flip stolen cars in GTA 6",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ]
+  },
+  {
+   "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-12-0747-justice-score-v2-clip/reel.mp4",
+   "hook": "GTA 6's score just dropped",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ]
   }
  ]
 }
