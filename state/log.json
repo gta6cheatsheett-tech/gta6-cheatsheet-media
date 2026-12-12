@@ -500,6 +500,49 @@
     "youtube": "error: Buffer daily posting limit reached; left errored"
    },
    "note": "Clip 10.4s (airboat, scuba, jet ski, gym). Carousel v1+v2 renders failed (v1 commit race / setup-ffmpeg Failed to read version from readme); v3 succeeded. No IG comments."
+  },
+  {
+   "date": "2026-12-11",
+   "slot": "7:47 PM",
+   "time": "2026-12-11T19:59-06:00",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "formats": [
+    "clip reel",
+    "story"
+   ],
+   "pillar": "tips (test: tips clip in 7:47 PM slot instead of engagement)",
+   "hook": "3 GTA 6 tips nobody tells you",
+   "art": [],
+   "source": "Trailer_2",
+   "scenes": [
+    11,
+    13,
+    5,
+    8
+   ],
+   "ids": {
+    "clip_job": "2026-12-11-1947-3-tips-clip",
+    "instagram_reel": "18145165279544613",
+    "instagram_story": "18033659372926259",
+    "tiktok_buffer": "6b1caa77669944ad5fab4814",
+    "youtube_buffer": "6b1caa826424bceeb2f03231"
+   },
+   "sources": [
+    "Push Square GTA 6 tips (cash lost when Wasted/Busted, BuckMe ATM Finder, Pay 'N' Spray registration, RydeMe skip $100)",
+    "GTABase keep money safe",
+    "Dot Esports fast travel",
+    "player.one fast travel $100 skip"
+   ],
+   "status": {
+    "instagram": "published",
+    "tiktok": "sending",
+    "youtube": "sent"
+   },
+   "note": "First Trailer_2 clip (now indexed). 14.4s. Run on time. Frames checked by downloading reel to the workspace (curl to raw.githubusercontent works) and extracting stills. No IG comments in last 3d. YouTube cap looks rolling-24h: posted fine with only one YT post in prior 24h."
   }
  ],
  "misses": [
@@ -736,6 +779,93 @@
     "note": "Buffer shows 0 views on all 3 Shorts today (may lag)"
    },
    "lessons": "Money/how-to footage clip wins again (~4x views of other clips on TikTok, best IG reach). News clip held attention (11.9s avg) but got almost no likes. Carousels show 0 reach in Windsor cache. Test tomorrow: money/tips footage clip in the 7:47 PM slot too (tips vs engagement)."
+  },
+  "2026-12-11": {
+   "instagram": {
+    "followers": 1,
+    "posts": [
+     {
+      "media_id": "18118726799136923",
+      "hook": "2 easy money makers",
+      "type": "clip reel",
+      "reach": 107,
+      "views": 127,
+      "likes": 0
+     },
+     {
+      "media_id": "18125160121980618",
+      "hook": "What are you doing first",
+      "type": "clip reel",
+      "reach": 111,
+      "views": 146,
+      "likes": 1
+     },
+     {
+      "media_id": "17893514886619568",
+      "hook": "Stop being broke",
+      "type": "clip reel",
+      "reach": 129,
+      "views": 148,
+      "likes": 1
+     },
+     {
+      "type": "carousels (GOTY, side activities, VC spots, update)",
+      "reach": 0,
+      "note": "Windsor shows 0 for every carousel; likely a cache/insights gap"
+     }
+    ]
+   },
+   "tiktok": {
+    "posts": [
+     {
+      "hook": "Stop being broke (money clip)",
+      "views": 1010,
+      "reach": 819,
+      "likes": 45,
+      "avg_watch_s": 6.82
+     },
+     {
+      "hook": "GTA 6 just won GOTY (news clip)",
+      "views": 444,
+      "likes": 29,
+      "eng": 6.53,
+      "avg_watch_s": 3.2
+     },
+     {
+      "hook": "GTA 6 update (news clip)",
+      "views": 253,
+      "likes": 1,
+      "avg_watch_s": 10.35
+     },
+     {
+      "hook": "Vice City looks unreal",
+      "views": 248,
+      "likes": 13,
+      "eng": 5.24
+     },
+     {
+      "hook": "2 easy money makers",
+      "views": 185,
+      "likes": 5,
+      "avg_watch_s": 8.74
+     },
+     {
+      "hook": "What are you doing first (engagement)",
+      "views": 104,
+      "likes": 0,
+      "avg_watch_s": 3.84
+     },
+     {
+      "hook": "Rockstar really added THIS (side activities)",
+      "views": 1,
+      "note": "posted ~2.7h ago"
+     }
+    ]
+   },
+   "youtube": {
+    "note": "Buffer still reports 0 views on every Short (5 sent); 3 errored on daily cap"
+   },
+   "lessons": "Money/tips clips still lead TikTok (1,010 views) and timely news with a big claim (GOTY) is #2 with best like rate (6.5%). Pure engagement/poll clip is last on TikTok (104 views, 0 likes). Instagram reels flat at ~110-130 reach regardless of topic; carousels show 0 reach. Next test: tomorrow 7:47 AM news slot uses a bold-claim hook in the GOTY style."
   }
  },
  "used_scenes": [
@@ -943,6 +1073,26 @@
    "date": "2026-12-11",
    "source": "Extended_Look",
    "scene": "EL@1038.8"
+  },
+  {
+   "date": "2026-12-11",
+   "scene": 11,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-11",
+   "scene": 13,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-11",
+   "scene": 5,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-11",
+   "scene": 8,
+   "source": "Trailer_2"
   }
  ]
 }
