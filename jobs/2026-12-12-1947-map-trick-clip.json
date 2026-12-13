@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-12-1947-map-trick-clip",
+ "type": "clip",
+ "source": "Trailer_2",
+ "segments": [
+  {
+   "scene": 23,
+   "max": 3
+  },
+  {
+   "scene": 10,
+   "max": 3.5
+  },
+  {
+   "scene": 35,
+   "max": 3.5
+  },
+  {
+   "scene": 39,
+   "max": 3
+  }
+ ],
+ "hook": "GTA 6'S MAP IS HIDING THIS",
+ "captions": [
+  "Dark blue buildings on the map? You can go inside",
+  "Get close and the minimap shows the door as a white line",
+  "Use Focus: white door = open it, red door = alarm",
+  "Sleep in your safehouse bed to skip to morning, noon, evening or night"
+ ]
+}
