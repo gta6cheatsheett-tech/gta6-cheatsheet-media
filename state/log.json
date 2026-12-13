@@ -673,6 +673,45 @@
     "tiktok": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 16:53); Windsor TikTok/YouTube publishing scopes still missing",
     "youtube": "not posted (same block)"
    }
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "7:47 PM",
+   "time": "2026-12-12T20:05-06:00",
+   "platforms": [
+    "instagram"
+   ],
+   "formats": [
+    "clip reel",
+    "story"
+   ],
+   "pillar": "tips (second tip set; leaning into tips clips)",
+   "hook": "GTA 6's map is hiding this",
+   "art": [],
+   "source": "Trailer_2",
+   "scenes": [
+    23,
+    10,
+    35,
+    39
+   ],
+   "ids": {
+    "clip_job": "2026-12-12-1947-map-trick-clip",
+    "instagram_reel": "18458868169123437",
+    "instagram_story": "18066082457800570"
+   },
+   "sources": [
+    "VGC beginner guide (dark/light blue map, white line minimap, Focus white/red doors, sleep at Jason's)",
+    "GamesRadar / Dexerto / Push Square / PC Games (dark blue = enterable)",
+    "GameTyrant + PC Games (red door = alarm)",
+    "PowerPyx / Metaforge / games.gg (sleep: morning/noon/evening/night)"
+   ],
+   "note": "Run on time. Clip 12.2s, frames + cover checked. No IG comments. Scene 39 segment actually shows a bedroom (fits sleep caption).",
+   "status": {
+    "instagram": "published",
+    "tiktok": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 19:52); Windsor TikTok/YouTube publishing scopes still missing",
+    "youtube": "not posted (same block)"
+   }
   }
  ],
  "misses": [
@@ -794,6 +833,15 @@
     "youtube"
    ],
    "reason": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 16:53); Windsor TikTok/YouTube publishing scopes still missing"
+  },
+  {
+   "date": "2026-12-12",
+   "slot": "7:47 PM",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 19:52); Windsor TikTok/YouTube publishing scopes still missing"
   }
  ],
  "metrics": {
@@ -1024,6 +1072,108 @@
     "note": "Buffer still reports 0 views on every Short (5 sent); 3 errored on daily cap"
    },
    "lessons": "Money/tips clips still lead TikTok (1,010 views) and timely news with a big claim (GOTY) is #2 with best like rate (6.5%). Pure engagement/poll clip is last on TikTok (104 views, 0 likes). Instagram reels flat at ~110-130 reach regardless of topic; carousels show 0 reach. Next test: tomorrow 7:47 AM news slot uses a bold-claim hook in the GOTY style."
+  },
+  "2026-12-12": {
+   "instagram": {
+    "followers": 1,
+    "media_count": 18,
+    "note": "Windsor cache (no on-demand refresh on plan)",
+    "posts": [
+     {
+      "media_id": "18001382421105720",
+      "hook": "How to flip stolen cars",
+      "type": "clip reel",
+      "reach": 136,
+      "views": 158,
+      "likes": 0
+     },
+     {
+      "media_id": "18145165279544613",
+      "hook": "3 GTA 6 tips nobody tells you",
+      "type": "clip reel",
+      "reach": 114,
+      "views": 141,
+      "saves": 2
+     },
+     {
+      "media_id": "18118726799136923",
+      "hook": "2 easy money makers",
+      "type": "clip reel",
+      "reach": 107,
+      "views": 127
+     },
+     {
+      "media_id": "18125160121980618",
+      "hook": "What are you doing first",
+      "type": "clip reel",
+      "reach": 111,
+      "views": 146,
+      "likes": 1
+     },
+     {
+      "type": "carousels (score, Leonida Keys, side activities, GOTY)",
+      "reach": 0,
+      "note": "still 0 in Windsor"
+     }
+    ]
+   },
+   "tiktok": {
+    "posts": [
+     {
+      "hook": "Stop being broke",
+      "views": 1013,
+      "reach": 937,
+      "likes": 45,
+      "avg_watch_s": 6.83
+     },
+     {
+      "hook": "GTA 6 just won GOTY",
+      "views": 470,
+      "likes": 30,
+      "eng": 6.38,
+      "avg_watch_s": 3.17
+     },
+     {
+      "hook": "2 easy money makers",
+      "views": 317,
+      "likes": 17,
+      "eng": 5.36,
+      "avg_watch_s": 18.67
+     },
+     {
+      "hook": "3 tips nobody tells you",
+      "views": 293,
+      "likes": 13,
+      "eng": 4.44,
+      "avg_watch_s": 7.22
+     },
+     {
+      "hook": "GTA 6 update",
+      "views": 270,
+      "likes": 1
+     },
+     {
+      "hook": "Vice City looks unreal",
+      "views": 248,
+      "likes": 13
+     },
+     {
+      "hook": "What are you doing first",
+      "views": 104,
+      "likes": 0
+     },
+     {
+      "hook": "Rockstar really added THIS",
+      "views": 1,
+      "note": "stalled"
+     }
+    ],
+    "note": "No new TikTok posts today (Buffer blocked)"
+   },
+   "youtube": {
+    "note": "Shorts still ~0 views (3 tips: 2 views)"
+   },
+   "lessons": "Tips/money clips keep winning: first IG save (3 tips reel, 2 saves) and best IG reach (cars reel 136). TikTok 3-tips clip got 293 views/13 likes in ~22h; derby/hunting has best watch time (18.7s avg = rewatches). Engagement polls remain last. Tomorrow test: numbered list hook on the 11:47 AM money clip (e.g. \"3 ways to...\") vs plain how-to."
   }
  },
  "used_scenes": [
@@ -1311,9 +1461,37 @@
    "date": "2026-12-12",
    "scene": 19,
    "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 23,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 10,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 35,
+   "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-12",
+   "scene": 39,
+   "source": "Trailer_2"
   }
  ],
  "pending_reposts": [
+  {
+   "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-12-1947-map-trick-clip/reel.mp4",
+   "hook": "GTA 6's map is hiding this",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ]
+  },
   {
    "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-12-1647-leonida-keys-clip/reel.mp4",
    "hook": "The Leonida Keys look unreal",
