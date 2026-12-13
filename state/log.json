@@ -712,6 +712,83 @@
     "tiktok": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 19:52); Windsor TikTok/YouTube publishing scopes still missing",
     "youtube": "not posted (same block)"
    }
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "7:47 AM (catch-up)",
+   "time": "2026-12-13T14:12-06:00",
+   "platforms": [
+    "instagram"
+   ],
+   "formats": [
+    "carousel"
+   ],
+   "pillar": "Day X in Leonida tips (no official news in last 24h)",
+   "hook": "Day 25 in Leonida: treasure diving 101",
+   "art": [
+    "Leonida_Keys_04",
+    "Jason_Duval_05",
+    "Vice_City_15",
+    "Jason_Duval_08",
+    "Jason_and_Lucia_05"
+   ],
+   "source": null,
+   "scenes": [],
+   "ids": {
+    "carousel_job": "2026-12-13-0747-day25-treasure-diving",
+    "instagram_carousel": "17909571189354520"
+   },
+   "sources": [
+    "GTABase Kenton treasure guide",
+    "KeenGamer Kenton 7 treasure sets (unlock after Island Dreams, scuba on boat + dock)",
+    "player.one/Push Square: 33 Underwater Discoveries vs 7 Kenton sets",
+    "xboxplay + bloxodes: Kenton calls with wreck locations"
+   ],
+   "status": {
+    "instagram": "published",
+    "tiktok": "n/a (carousel)",
+    "youtube": "n/a"
+   },
+   "note": "No 7:47 AM run fired today. Caught up during the 11:47 run (which itself fired ~2h late). Carousel staggered after clip render: no race."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "11:47 AM",
+   "time": "2026-12-13T14:15-06:00",
+   "platforms": [
+    "instagram"
+   ],
+   "formats": [
+    "clip reel",
+    "story"
+   ],
+   "pillar": "how-to/money (test: numbered-list hook)",
+   "hook": "3 ways to make money early in GTA 6",
+   "art": [],
+   "source": "Extended_Look",
+   "scenes": [
+    "EL 999.6-1003.5",
+    "EL 1042.3-1044.9",
+    "EL 1080.2-1083.2",
+    "EL 1072-1075"
+   ],
+   "ids": {
+    "clip_job": "2026-12-13-1147-3-ways-money-v2-clip",
+    "instagram_reel": "17959017564321972",
+    "instagram_story": "18112060183960944"
+   },
+   "sources": [
+    "Dot Esports early money guide (Illegal Operations, Kenton, store robbery, deposit)",
+    "KeenGamer + Skycoach: Illegal Operations reset after cooldown",
+    "GTABase: fences, BuckMe deposit",
+    "Push Square (prior): cash lost when Wasted/Busted"
+   ],
+   "status": {
+    "instagram": "published",
+    "tiktok": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 13:52 CT); Windsor TikTok/YouTube publishing scopes still missing",
+    "youtube": "not posted (same block)"
+   },
+   "note": "Run fired 2h04m late. v1 clip rejected after frame check: first shot was a shooting-range activity (paper targets), mismatched the gang-hideout caption; v2 uses EL van/duffel bag shot. Clip 12.4s, frames + cover checked. No IG comments in last 3d."
   }
  ],
  "misses": [
@@ -842,6 +919,25 @@
     "youtube"
    ],
    "reason": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 19:52); Windsor TikTok/YouTube publishing scopes still missing"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "7:47 AM",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "No run fired for the slot; caught up at ~2:12 PM on Instagram (carousel)."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "11:47 AM",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 13:52 CT); Windsor TikTok/YouTube publishing scopes still missing"
   }
  ],
  "metrics": {
@@ -1481,9 +1577,37 @@
    "date": "2026-12-12",
    "scene": 39,
    "source": "Trailer_2"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Extended_Look",
+   "scene": "EL@999.6"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Extended_Look",
+   "scene": "EL@1042.3"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Extended_Look",
+   "scene": "EL@1080.2"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Extended_Look",
+   "scene": "EL@1072"
   }
  ],
  "pending_reposts": [
+  {
+   "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-13-1147-3-ways-money-v2-clip/reel.mp4",
+   "hook": "3 ways to make money early in GTA 6",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ]
+  },
   {
    "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-12-1947-map-trick-clip/reel.mp4",
    "hook": "GTA 6's map is hiding this",
