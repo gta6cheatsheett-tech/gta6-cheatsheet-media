@@ -1,0 +1,67 @@
+{
+ "id": "2026-12-13-1647-grassrivers-v2",
+ "formats": [
+  "carousel"
+ ],
+ "slides": [
+  {
+   "art": "Grassrivers_01",
+   "kicker": "REGION SPOTLIGHT",
+   "headline": "Welcome to Grassrivers",
+   "lines": [
+    "Leonida's wild wetlands",
+    "Swipe for what Rockstar revealed"
+   ]
+  },
+  {
+   "art": "Grassrivers_03",
+   "kicker": "THE VIBE",
+   "headline": "Leonida's Everglades",
+   "lines": [
+    "Sawgrass, swamps and mangroves",
+    "Rockstar's take on Florida's Everglades"
+   ]
+  },
+  {
+   "art": "Grassrivers_05",
+   "kicker": "WATCH OUT",
+   "headline": "Gators are just the start",
+   "lines": [
+    "Rockstar warns of deadlier predators",
+    "and weirder discoveries in the mangroves"
+   ]
+  },
+  {
+   "art": "Grassrivers_07",
+   "kicker": "QUICK FACTS",
+   "headline": "Grassrivers at a glance",
+   "rows": [
+    [
+     "Type",
+     "Wetlands"
+    ],
+    [
+     "Inspired by",
+     "The Everglades"
+    ],
+    [
+     "Famous for",
+     "Alligators"
+    ],
+    [
+     "Leonida regions",
+     "1 of 6"
+    ]
+   ]
+  },
+  {
+   "art": "Grassrivers_08",
+   "kicker": "GTA 6 CHEAT SHEET",
+   "headline": "Save + follow",
+   "lines": [
+    "Daily GTA 6 tips and spotlights",
+    "@gta6.cheatsheet"
+   ]
+  }
+ ]
+}
