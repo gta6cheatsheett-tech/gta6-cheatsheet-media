@@ -789,6 +789,74 @@
     "youtube": "not posted (same block)"
    },
    "note": "Run fired 2h04m late. v1 clip rejected after frame check: first shot was a shooting-range activity (paper targets), mismatched the gang-hideout caption; v2 uses EL van/duffel bag shot. Clip 12.4s, frames + cover checked. No IG comments in last 3d."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "4:47 PM (catch-up)",
+   "time": "2026-12-14T01:10-06:00",
+   "platforms": [
+    "instagram"
+   ],
+   "formats": [
+    "carousel"
+   ],
+   "pillar": "spotlight: Grassrivers region",
+   "hook": "Welcome to Grassrivers",
+   "art": [
+    "Grassrivers_01",
+    "Grassrivers_03",
+    "Grassrivers_05",
+    "Grassrivers_07",
+    "Grassrivers_08"
+   ],
+   "source": null,
+   "scenes": [],
+   "ids": {
+    "carousel_job": "2026-12-13-1647-grassrivers-v2",
+    "instagram_carousel": "18394311421239500"
+   },
+   "status": {
+    "instagram": "published",
+    "tiktok": "n/a (carousel)",
+    "youtube": "n/a"
+   },
+   "note": "First render failed on a git push conflict (two render jobs at once); v2 retry succeeded.",
+   "sources": [
+    "GamesRadar, Game Informer, GamingBolt, KUTV: Grassrivers = Everglades-inspired wetlands, alligators, deadlier predators/weirder discoveries in mangroves, one of six regions"
+   ]
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "7:47 PM",
+   "time": "2026-12-14T01:05-06:00",
+   "platforms": [
+    "instagram"
+   ],
+   "formats": [
+    "clip reel",
+    "story"
+   ],
+   "pillar": "engagement (pick a number)",
+   "hook": "Pick your Leonida vibe: 1, 2, 3 or 4?",
+   "art": [],
+   "source": "Trailer_1",
+   "scenes": [
+    6,
+    10,
+    12,
+    8
+   ],
+   "ids": {
+    "clip_job": "2026-12-13-1947-pick-vibe-clip",
+    "instagram_reel": "18658316821048114",
+    "instagram_story": "18096029963298047"
+   },
+   "status": {
+    "instagram": "published",
+    "tiktok": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 00:52 CT Dec 14); Windsor TikTok/YouTube publishing scopes still missing",
+    "youtube": "not posted (same block)"
+   },
+   "note": "Run fired 5h03m late (06:50 UTC). Clip 9.1s; cover checked (frame check by playback not possible in pane). No IG comments in last 7d."
   }
  ],
  "misses": [
@@ -938,6 +1006,25 @@
     "youtube"
    ],
    "reason": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 13:52 CT); Windsor TikTok/YouTube publishing scopes still missing"
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "4:47 PM",
+   "platforms": [
+    "instagram",
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "No run fired for the slot; caught up at ~1:10 AM Dec 14 on Instagram (carousel)."
+  },
+  {
+   "date": "2026-12-13",
+   "slot": "7:47 PM",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ],
+   "reason": "not posted: Buffer upload_asset still fails ('connector requires additional permissions', retested 00:52 CT Dec 14); Windsor TikTok/YouTube publishing scopes still missing; run itself fired 5h late, Instagram posted ~1:05 AM Dec 14"
   }
  ],
  "metrics": {
@@ -1270,6 +1357,76 @@
     "note": "Shorts still ~0 views (3 tips: 2 views)"
    },
    "lessons": "Tips/money clips keep winning: first IG save (3 tips reel, 2 saves) and best IG reach (cars reel 136). TikTok 3-tips clip got 293 views/13 likes in ~22h; derby/hunting has best watch time (18.7s avg = rewatches). Engagement polls remain last. Tomorrow test: numbered list hook on the 11:47 AM money clip (e.g. \"3 ways to...\") vs plain how-to."
+  },
+  "2026-12-13": {
+   "instagram": {
+    "followers": 1,
+    "media_count": 21,
+    "posts": [
+     {
+      "media_id": "18458868169123437",
+      "hook": "GTA 6's map is hiding this",
+      "type": "clip reel",
+      "reach": 131,
+      "views": 162
+     },
+     {
+      "media_id": "17959017564321972",
+      "hook": "3 ways to make money early",
+      "type": "clip reel",
+      "reach": 124,
+      "views": 160
+     },
+     {
+      "media_id": "18001382421105720",
+      "hook": "How to flip stolen cars",
+      "reach": 138,
+      "views": 161
+     },
+     {
+      "media_id": "18145165279544613",
+      "hook": "3 GTA 6 tips nobody tells you",
+      "reach": 114,
+      "views": 141,
+      "saves": 2
+     },
+     {
+      "type": "carousels (score, Leonida Keys, Day 25 treasure diving)",
+      "reach": 0
+     }
+    ]
+   },
+   "tiktok": {
+    "note": "No new TikTok posts since Dec 11 (Buffer blocked)",
+    "posts": [
+     {
+      "hook": "Stop being broke",
+      "views": 1015,
+      "likes": 45
+     },
+     {
+      "hook": "GTA 6 just won GOTY",
+      "views": 475,
+      "likes": 31
+     },
+     {
+      "hook": "3 tips nobody tells you",
+      "views": 372,
+      "likes": 16,
+      "avg_watch_s": 7.28
+     },
+     {
+      "hook": "2 easy money makers",
+      "views": 333,
+      "likes": 18,
+      "avg_watch_s": 18.12
+     }
+    ]
+   },
+   "youtube": {
+    "note": "no new Shorts (blocked)"
+   },
+   "lessons": "Numbered-list money hook (3 ways) landed mid-pack on IG (reach 124, 0 likes) - no lift vs plain how-to; IG reels stuck at ~115-140 reach with 1 follower. Carousels still 0 reach in Windsor on every post (5 in a row) - likely not distributed or not reported. Tomorrow test: replace the 4:47 PM carousel's IG feed slot with a second clip reel? (format test kept to one variable: post the 7:47 AM news/recap as a Reel instead of carousel)."
   }
  },
  "used_scenes": [
@@ -1597,9 +1754,37 @@
    "date": "2026-12-13",
    "source": "Extended_Look",
    "scene": "EL@1072"
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Trailer_1",
+   "scene": 6
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Trailer_1",
+   "scene": 10
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Trailer_1",
+   "scene": 12
+  },
+  {
+   "date": "2026-12-13",
+   "source": "Trailer_1",
+   "scene": 8
   }
  ],
  "pending_reposts": [
+  {
+   "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-13-1947-pick-vibe-clip/reel.mp4",
+   "hook": "Pick your Leonida vibe: 1, 2, 3 or 4?",
+   "platforms": [
+    "tiktok",
+    "youtube"
+   ]
+  },
   {
    "clip": "https://raw.githubusercontent.com/gta6cheatsheett-tech/gta6-cheatsheet-media/main/out/2026-12-13-1147-3-ways-money-v2-clip/reel.mp4",
    "hook": "3 ways to make money early in GTA 6",
