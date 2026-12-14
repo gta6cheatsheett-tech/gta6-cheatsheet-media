@@ -1,0 +1,30 @@
+{
+ "id": "2026-12-13-1947-pick-vibe-clip",
+ "type": "clip",
+ "source": "Trailer_1",
+ "segments": [
+  {
+   "start": 11.2,
+   "end": 14.9
+  },
+  {
+   "start": 23.3,
+   "end": 24.8
+  },
+  {
+   "start": 27.45,
+   "end": 28.95
+  },
+  {
+   "start": 19.2,
+   "end": 21.7
+  }
+ ],
+ "hook": "PICK YOUR LEONIDA VIBE: 1, 2, 3 OR 4?",
+ "captions": [
+  "1. Beach day in Vice City",
+  "2. Speedboat across the bay",
+  "3. Lowriders on the back streets",
+  "4. Sunset over the wetlands"
+ ]
+}
